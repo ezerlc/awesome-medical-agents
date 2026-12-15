@@ -6,7 +6,7 @@
 
 From consultations and electronic health records to imaging tools, this collection examines how agents gather information, act on it and detect failures.
 
-[CSV bibliography](papers.en.csv) · [BibTeX citations](papers.bib) · [Reading guide](#guide) · [Selection and updates](#scope)
+[CSV bibliography](papers.en.csv) · [BibTeX citations](papers.bib) · [Selection and updates](#scope)
 
 <a name="topics"></a>
 
@@ -20,19 +20,6 @@ From consultations and electronic health records to imaging tools, this collecti
 | [Hospital simulation and interactive training](#s4) | 3 | 14–16 |
 | [Imaging and specialist tools](#s5) | 2 | 17–18 |
 | [Clinical evaluation and its limits](#s6) | 2 | 19–20 |
-
-<a name="guide"></a>
-
-## Reading guide
-
-[简体中文](README.md#guide) · [Back to topics](#topics)
-
-| Research question | Read together | What to look for |
-| --- | --- | --- |
-| How does simulation translate to primary care? | [AMIE](#p01) → [Primary care study](#p02) | Who supervises, who can intervene and which outcomes count? |
-| How should EHR actions be evaluated? | [MedAgentBench](#p07) → [v2](#p08) | What changed in the interface, memory and task difficulty? |
-| When does collaboration pay off? | [MedAgents](#p10) → [MedAgentBoard](#p12) → [Cost comparison](#p13) | Compare gains, latency and failure rates at equal budgets. |
-| How should chest X-ray tools be evaluated? | [MedRAX](#p17) → [Nodule detection](#p18) | Distinguish question answering, lesion detection and clinical utility. |
 
 <a name="s1"></a>
 
