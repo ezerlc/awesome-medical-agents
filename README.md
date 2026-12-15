@@ -6,7 +6,7 @@
 
 从问诊、病历操作到影像工具，关注智能体如何获取信息、执行动作，以及如何发现失败。
 
-[CSV 题录](papers.csv) · [BibTeX 引用](papers.bib) · [筛选与更新](#scope)
+[CSV 题录](papers.csv) · [BibTeX 引用](papers.bib)
 
 <a name="topics"></a>
 
@@ -94,17 +94,3 @@
 | --- | --- | --- | --- |
 | <a name="p19"></a>**19 · 临床决策局限**<br>[Evaluation and mitigation of the limitations of large language models in clinical decision-making](https://doi.org/10.1038/s41591-024-03097-1) | Nature Medicine · 2024<br>方法学对照 | 从主动获取信息、遵循指南等角度检验大模型的临床决策能力。适合据此建立错误分类表。 | 这是临床决策评测参照，不能把特定模型的结果外推到所有智能体。 |
 | <a name="p20"></a>**20 · 知识与实践差距**<br>[Knowledge-Practice Performance Gap in Clinical Large Language Models: Systematic Review of 39 Benchmarks](https://doi.org/10.2196/84120) | JMIR · 2025<br>系统综述 | 梳理 39 个基准，帮助区分知识记忆题、实践任务和临床就绪度。 | 覆盖范围比智能体更广。用于设计评价维度，不能替代具体系统的临床验证。 |
-
-<a name="scope"></a>
-
-## 筛选与更新说明
-
-[English](README.en.md#scope) · [返回目录](#topics)
-
-| 项目 | 说明 |
-| --- | --- |
-| 检索 | 精选书目，未做穷尽式系统检索。围绕 AgentClinic、MedAgentBench、MedRAX、MDAgents、临床决策和对话诊断等主题检索 Crossref、Europe PMC 或核对 arXiv 记录。 |
-| 范围 | 优先收录交互机制明确、有可复用评测、强对照或真实场景验证的研究。最后一组提供评测方法参照。排除纯静态问答榜单、无关同名项目和论文评议。 |
-| 版本 | 同一工作合并展示，优先链接已匹配的出版版本。arXiv 按首次提交年份标注，仅表示此处引用该版本。期刊年份取题录卷期年，可能与上线年份不同。 |
-| 证据 | 导读依据公开题录、摘要和相关版本整理，包含编者建议。未逐篇阅读全文或运行代码。代码链接取自作者摘要。模拟器表现、回顾性结果与前瞻性患者结局应分开解释。 |
-| 更新 | 核对 DOI 或 arXiv 编号，补充研究场景、对照、阅读价值和局限。保留引用键，同步更新两版 README、两份 CSV 和共享 BibTeX。请勿提交患者数据或未经许可的全文。 |

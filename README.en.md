@@ -6,7 +6,7 @@
 
 From consultations and electronic health records to imaging tools, this collection examines how agents gather information, act on it and detect failures.
 
-[CSV bibliography](papers.en.csv) · [BibTeX citations](papers.bib) · [Selection and updates](#scope)
+[CSV bibliography](papers.en.csv) · [BibTeX citations](papers.bib)
 
 <a name="topics"></a>
 
@@ -94,17 +94,3 @@ From consultations and electronic health records to imaging tools, this collecti
 | --- | --- | --- | --- |
 | <a name="p19"></a>**19 · Clinical decision-making limits**<br>[Evaluation and mitigation of the limitations of large language models in clinical decision-making](https://doi.org/10.1038/s41591-024-03097-1) | Nature Medicine · 2024<br>Methodological reference | The study examines how language models gather information and follow guidelines in clinical decisions. It can inform an error taxonomy. | Use this as an evaluation reference. Findings for particular models may not generalize to all agents. |
 | <a name="p20"></a>**20 · Knowledge–practice gap**<br>[Knowledge-Practice Performance Gap in Clinical Large Language Models: Systematic Review of 39 Benchmarks](https://doi.org/10.2196/84120) | JMIR · 2025<br>Systematic review | The review covers 39 benchmarks and helps distinguish knowledge recall, practical tasks and clinical readiness. | The review extends beyond agents. Use it to choose evaluation criteria. Individual systems still need clinical validation. |
-
-<a name="scope"></a>
-
-## Selection and updates
-
-[简体中文](README.md#scope) · [Back to topics](#topics)
-
-| Item | Details |
-| --- | --- |
-| Search | This is a curated collection, not an exhaustive systematic review. We searched Crossref and Europe PMC or checked arXiv records for AgentClinic, MedAgentBench, MedRAX, MDAgents, clinical decision-making and diagnostic dialogue. |
-| Scope | We favor clearly defined interactions, reusable evaluations, strong comparisons or real-world validation. The last section provides methodological references. We exclude static QA leaderboards, unrelated namesakes and peer review reports. |
-| Versions | We group versions of the same work and link to the published paper when matched. The arXiv year marks initial submission and identifies the version cited here. Journal issue years may differ from online publication dates. |
-| Evidence | Notes draw on public records, abstracts and related versions and include editorial suggestions. We did not read every full text or run the code. Code links come from author abstracts. Interpret simulation results, retrospective findings and prospective patient outcomes separately. |
-| Updates | Verify the DOI or arXiv ID. Describe the setting, comparisons, relevance and limitations. Preserve citation keys and update both READMEs, both CSVs and the shared BibTeX file together. Do not submit patient data or unauthorized full texts. |
