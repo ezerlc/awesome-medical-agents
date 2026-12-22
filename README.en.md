@@ -2,8 +2,6 @@
 
 [简体中文](README.md) · **English**
 
-**20 papers · 6 topics · 2024–2026**　First compiled on 2026-12-15.
-
 From consultations and electronic health records to imaging tools, this collection examines how agents gather information, act on it and detect failures.
 
 [CSV bibliography](papers.en.csv) · [BibTeX citations](papers.bib)
